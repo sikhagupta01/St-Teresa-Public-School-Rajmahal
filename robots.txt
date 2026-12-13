@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://st-teresa-public-school-rajmahal.vercel.app/sitemap.xml
